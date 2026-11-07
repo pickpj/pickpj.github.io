@@ -302,3 +302,5 @@ itables.show(pd.DataFrame(jmetro),
 
 :::
 
+
+Earlier I highlighted how language learners may be excluded from the data. So, [I looked into JLPT test data](../JLPT/jlpt.qmd) to try and cover this gap. In the whole US there were only 2556 N1/N2 test takers in 2025! (Caveats: People take it in Japan as well; testtaker != certified [~30-40% pass rate overseas])  

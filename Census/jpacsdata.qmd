@@ -268,3 +268,5 @@ Below is my best estimate at a working age population correction factor.
 One issue with this estimate is the use of race/ethnicity instead of language ability. However the alternative, language ability/age dataset, is grouped up into the larger group of API (Asia/Pacific Islander). This is problematic due to the sheer size and diversity of individuals coming from Asia (Japanese immigrants are but a small fraction of that).  
 
 :::  
+
+Earlier I highlighted how language learners may be excluded from the data. So, [I looked into JLPT test data](../JLPT/jlpt.qmd) to try and cover this gap. In the whole US there were only 2556 N1/N2 test takers in 2025! (Caveats: People take it in Japan as well; testtaker != certified [~30-40% pass rate overseas])  

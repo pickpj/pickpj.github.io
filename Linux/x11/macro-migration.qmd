@@ -2,31 +2,32 @@
 title: "Difficulties migrating to Wayland from X11"
 ---  
 
-With support for X11 seeming to dwindle I have to figure out how to: migrate my macros over and make sure other tools are working properly. This isn't straight forward as many tools like xdotool, xsel, autokey, wmctrl, xrandr, and ahk-x11 can't easily be replaced. So the following is my planning on how to smoothen a transition to Wayland.   
-The ¯\\\_(ツ)_/¯ does not indicate that it is not possible, but rather that I could not find a reasonable solution.  
+With support for X11 seeming to dwindle I have to figure out how to: migrate my macros over and make sure other tools are working properly. This isn't straight forward as many tools like xdotool, xsel, autokey, wmctrl, xrandr, and ahk-x11 can't easily be replaced. So the following is how I'm managing the shortcomings.  
 
-## Macros
+## Macros  
 
 ---  
   
 **X11:** `xdotool windowminimize $(xdotool getactivewindow)` Minimizes active window.  
 **Wayland (KDE):** `kdotool windowminimize $(kdotool getactivewindow)`  
 ^Wish this was transferable and not just kde :(  
+Works perfectly though.  
   
 ---  
   
 **X11:** autokey python script to set [music player, note-taking tool, IDE, Okular, LLM tool] as the active window, minimize if active, open if not open.  
-**Wayland:** ¯\\\_(ツ)_/¯ Probably kde only solution  
+**Wayland:** I haven't implemented yet  
   
 ---  
   
 **X11:** autokey text expansion  
-**Wayland:** waybinder  
+**Wayland:** Haven't implemented / found the right tool for this.  
   
 ---  
   
 **X11:** `xsel` I pipe xsel to TTS cli tools. Enables an easy TTS macro that is agnostic of the TTS tool.  
 **Wayland:** wl-paste -> cache -> copy -> wl-paste | TTS -> wl-copy cache -> rm cache  
+I haven't implemented, just theoretical.
   
 ---  
   
@@ -40,7 +41,18 @@ The ¯\\\_(ツ)_/¯ does not indicate that it is not possible, but rather that I
   Deactivate display  
     `xrandr --output DP-1 --off`  
 Why? Limited I/O on laptop, but the GPU can support more displays. ∴ More displays in VR/remote env.  
-**Wayland:** ¯\\\_(ツ)_/¯  [Maybe?](https://wayland-book.com/wayland-display/creation.html) But also not straight forward
-  
+**Wayland:** [Maybe?](https://wayland-book.com/wayland-display/creation.html)  
+I probably can't implement this.  
+
 ---  
+
+## Other  
+
+Japanese keyboard (anthy+ibus) broken - I hadn't used mozc before, but it seems alright so far (using fcitx5+mozc).  
+  1. I removed `ibus ibus-anthy libibus` (arch)  
+  2. Installed fcitx5-im and fcitx5-mozc  
+  3. (KDE settings) setup fcitx5 virtual keyboard + add mozc as input method  
+
+Sticky Notes broke - Replaced with kde widget sticky notes (meh, but good enough)  
+
 

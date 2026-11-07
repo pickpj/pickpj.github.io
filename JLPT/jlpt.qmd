@@ -8,11 +8,15 @@ JLPTデータの担当者へ、2024年からは"Qatar"|カタールが"Catarrh"�
 
 The Census Bureaus "at home language speaker" data paints an incomplete picture of language speakers. Thus, I decided to go through JLPT test data to get a better picture of the number of Japanese language learners throughout the US.  
 So I parsed through all the historical data that is stored in the superior data format of ... pdf ... wait. pls no.  
-  
+
 2010-2011 data is not included due to a PDF being rasterized, and the formatting being different in 2010.  
+
+:::{.column-margin}  
+![It's a trap!](./extra-jlpt/itsatrap.jpeg){.lightbox}
+:::  
   
 ### Test Locations (USA)  
-Here is a voronoi diagram of the "area" around each test site. It should be noted that this diagram is a 2d representation and is distorted by latitude and longitude. The real "area" around each test site is shorter and wider.  
+Here is a voronoi diagram of the "area" around each test site, for each year. It should be noted that this diagram is a 2d representation and is distorted by latitude and longitude. The real "area" around each test site is shorter and wider.  
 
 :::{.column-margin}  
 ![From <https://towardsdatascience.com/earth-isnt-flat-and-neither-should-your-voronoi-diagrams-be-25137e0a073b/>](./extra-jlpt/voronoi.jpeg){.lightbox}
@@ -66,6 +70,12 @@ m
 
 ### # of Test Takers (N1, N2)  
 On the JLPT site they display a [graph of total applicants increasing](https://www.jlpt.jp/e/statistics/index.html), but lets see how the trend holds for test takers of N1,N2.  
+
+:::{.column-margin}  
+![Total Applicant Graph from [JLPT site](https://www.jlpt.jp/e/statistics/index.html)](./extra-jlpt/jlptchart.jpeg){.lightbox}
+:::  
+  
+
 ```{python}  
 ax = pd.read_parquet("../../jplang/jlpt/n12.parquet").n12.plot.bar(title="Global Test Takers of N1 or N2", zorder=99, ylim=(0,700000))
 ax.text(0.5, 0.4, "p i c k p j", style="oblique", transform=ax.transAxes,
@@ -109,3 +119,4 @@ plt.legend(loc="upper left", bbox_to_anchor=(-0.65, 1.03))
 plt.show()
 
 ```  
+

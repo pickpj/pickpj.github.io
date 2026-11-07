@@ -41,7 +41,7 @@ website:
             - section: "ALPR"
               contents:
               - href: Mapping/ALPR/bigbrouter.qmd
-                text: Big B-router
+                text: Big b-router
               - href: Mapping/ALPR/bridges.qmd
                 text: Bridges
               - href: Mapping/ALPR/diff.qmd
@@ -66,15 +66,15 @@ website:
               contents:
               - href: Mapping/JPN/tokyochizu.qmd
                 text: Various maps
+          # - text: "---"
+          # - section: "ML/DL"
+          #   contents:
+          #     - section: "Image"
+          #       contents:
+          #       - href: MLDL/fastai.qmd
+          #         text: Image Classification
           - text: "---"
-          - section: "ML/DL"
-            contents:
-              - section: "Image"
-                contents:
-                - href: MLDL/fastai.qmd
-                  text: Image Classification
-          - text: "---"
-          - section: "Linux"
+          - section: "🐧 Linux"
             contents:
               - section: "Keyboard"
                 contents:
@@ -88,10 +88,6 @@ website:
           - text: "---"
           - text: "---"
           - text: "<div>Article count: <span id='arti-count'>#</span></div>"
-          # - section: "Other"
-          #   contents:
-          #   - href: Other/reusing.qmd
-          #     text: ♻️ Reusing Electronics
 format:
     html:
         title-prefix: pickpj

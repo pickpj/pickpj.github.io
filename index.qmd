@@ -30,9 +30,9 @@ Reading linux event files for advanced macro activation based on morse pattern k
 
 ## Recent Articles:  
 [Hawaii N1/N2](./JLPT/hawaii.qmd)  
-Pondering why JLPT test taking is so low (relative) in Honolulu.  
+Theorizing why N1,N2 JLPT test taking is relatively low in Honolulu.  
 [JLPT N1/N2 data](./JLPT/jlpt.qmd)  
-Gathering data from past JLPT test's to get data on workforce skills.   
+Gathering data from past JLPT test's to get data on workforce skills.  
 [Editing PBFs for Custom Routing](./Mapping/custom-routing-maps/editpbfs.qmd)  
 Listing the advantages of PBF editing for custom routing.     
 [Flood Routing](./Mapping/hydrology/noobhydrology.qmd)  

@@ -47,7 +47,7 @@ m
 ## Table
 ```{python}
 itables.show(pd.DataFrame(nodirgdf.drop(["geometry","camindex"], axis=1)[["State Full", "State", "ALPR ID", "url"]]),
-maxBytes=600000,  style="width:100%", allow_html=True)
+maxBytes=2500000,  style="width:100%", allow_html=True)
 ```
 :::  
 

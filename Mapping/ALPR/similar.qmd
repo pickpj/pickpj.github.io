@@ -57,7 +57,7 @@ m
 ```
 ## Table
 ```{python}
-itables.show(pd.DataFrame(similarcamsgdf.drop(["geometry"], axis=1)), maxBytes=600000,  style="width:100%", allow_html=True)
+itables.show(pd.DataFrame(similarcamsgdf.drop(["geometry"], axis=1)), maxBytes=250000,  style="width:100%", allow_html=True)
 ```
 :::  
 
