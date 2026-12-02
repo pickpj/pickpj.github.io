@@ -1,0 +1,36 @@
+---
+title: Legislation's impact on JLPT (2026)  
+---
+Here is a news article about how the JLPT was affected by visa rule changes  
+<https://mainichi.jp/english/articles/20261124/p2a/00m/0na/015000c>  
+
+---  
+
+In short,  
+Cause:  
+
+ >  Since October 2025, the government has tightened checks of Japanese-language proficiency for visas including Business Manager, Engineer/Specialist in Humanities/International Services, and Student.  
+
+ >  Starting in fiscal 2027, proof of Japanese proficiency at or above a specified level will also become mandatory for the Specified Skilled Worker (ii) status, intended for skilled workers in sectors facing severe labor shortages.  
+
+Effect:  
+
+ >  An official in charge said applications in 2026 "greatly exceeded previous numbers and we had no choice but to close applications early to ensure the test could be administered reliably."  
+
+---  
+
+The data for the 2026 July test has just been released, so lets see the impact.  
+
+![](./extra-legislation/postlegjlpt.jpg){.lightbox}  
+
+- The impact seems largely limited to just Japan  
+- Declines in N3,N4 test takers as a lot more test takers pursue the N2  
+
+- 6%, 3% increase to Japan, Overseas test takers  
+
+- -13%, -47% decline in N3, N4 test takers in Japan  
+- 23%, 64% increase to N1, N2 test takers in Japan  
+
+- 22%, 40% increase to N1, N2 certified in Japan  
+- 10%, 15% increase to N1, N2 certified overall  
+

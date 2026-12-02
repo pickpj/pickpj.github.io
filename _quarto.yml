@@ -24,7 +24,9 @@ website:
             - section: "JLPT"
               contents:
               - href: JLPT/jlpt.qmd
-                text: JLPT data
+                text: JLPT N1/N2 data
+              - href: JLPT/legislation.qmd
+                text: Visa Change Impact
               - href: JLPT/hawaii.qmd
                 text: Hawaii
           - text: "---"

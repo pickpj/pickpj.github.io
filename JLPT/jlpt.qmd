@@ -84,7 +84,11 @@ ax.text(0.5, 0.4, "p i c k p j", style="oblique", transform=ax.transAxes,
     path_effects.PathPatchEffect(offset=(4, -4), hatch="xOx", edgecolor=(0.2,0.3,0.7,0.5), facecolor=(0.8,0.8,0.8,0.15))])
 ax.grid(axis="y")
 ```  
-An increase from 587k (2019) to 660k (2025) [+12.4%] is a more modest increase compared to that of total applicants. The number of people who passed increased, but is similarly dampered only going from 197k (2019) to 210k (2025) [+6.9%]. Although, I'm quite interested to see how the recent changes to immigration laws will impact these figures for 2026 and beyond.  
+An increase from 587k (2019) to 660k (2025) [+12.4%] is a more modest increase compared to that of total applicants. The number of people who passed increased, but is similarly dampered only going from 197k (2019) to 210k (2025) [+6.9%]. Although, I'm quite interested to see how the recent changes to immigration laws will impact these figures for 2026 and beyond.**  
+
+::: {.callout-note}  
+[Visa Change Impact](legislation.qmd) I ended up doing this with the latest batch of test data (July 2026 data).  
+:::  
 
 Further, since it is of interest to me, lets see what the trend looks like for US test takers (of N1, N2).  
 ```{python}
